@@ -3,7 +3,7 @@
 > _(one-line pitch: what Juno does, for whom, in one sentence)_
 
 _Your name · cohort · date_
-
+Matthew DeLeon - AI PM - August 2026
 This repo is my final project for the **AI Product Management Certification**. Each module's artefact lives in its own folder; this README is the dashboard and the pitch.
 
 **How to use this template:** click **Use this template → Create a new repository**, name it `juno-pm`, and commit one module's artefact per session. Assemble this dashboard with the **Final Project Deliverables Builder** (paste its `README.md` output over this file).
