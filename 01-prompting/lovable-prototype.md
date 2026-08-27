@@ -5,7 +5,7 @@
 ## Prototype link
 
 _The public Lovable share URL._
-https://juno-ai-pilot.lovable.app
+
 _____
 
 ## What it demonstrates
